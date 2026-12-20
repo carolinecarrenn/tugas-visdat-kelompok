@@ -1,8 +1,11 @@
 # Lembar Deklarasi Penggunaan AI Generatif
 
 **Mata kuliah:** CAK4XBB3 Visualisasi Data, Fakultas Informatika, Telkom University
+
 **Proyek:** EduStat ID, Dashboard Interaktif Pendidikan Tinggi Indonesia per Provinsi, 2018–2025
+
 **Dashboard:** https://tugas-visdat-kelompok-mauve.vercel.app
+
 **Repositori:** https://github.com/carolinecarrenn/tugas-visdat-kelompok
 
 ## A. Identitas kelompok
