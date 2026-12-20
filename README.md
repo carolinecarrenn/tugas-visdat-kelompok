@@ -84,11 +84,14 @@ Satu halaman (`index.html`) dengan **tab vertikal** di sisi kiri. Di layar HP, t
 
 [Tampilan ponsel](assets/edustat-mobile.png)
 
+
 ## Dokumen pendukung
 
-- [Laporan Final (PDF, 5 halaman)](docs/Laporan_Final_Visdat.pdf)
-- [Outline Slide Presentasi (8 slide)](docs/OUTLINE_SLIDE.md)
+- [Laporan Final (PDF, 6 halaman)](docs/Laporan_Proyek_Akhir_EduStat_ID.pdf)
+- [Laporan Final (Word)](docs/Laporan_Proyek_Akhir_EduStat_ID.docx)
+- [Slide Presentasi (8 slide)](docs/EduStat%20ID%20–%20Presentasi%20Final%20Visdat.pptx)
 - [Lembar Deklarasi Penggunaan AI](docs/DEKLARASI_AI.md)
+- [Bukti Percakapan AI](docs/Screenshot_AI.pdf)
 
 ---
 
